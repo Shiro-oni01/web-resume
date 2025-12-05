@@ -1,0 +1,16 @@
+.trusted-by {
+  padding: 60px 0;
+  background-color: #fff;
+  text-align: center;
+}
+.logo-grid {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+.company-logo {
+  font-size: 18px;
+  color: #666;
+  font-weight: 500;
+}

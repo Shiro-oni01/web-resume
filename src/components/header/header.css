@@ -1,0 +1,32 @@
+.header {
+  padding: 20px 0;
+  background-color: #fff;
+  border-bottom: 1px solid #eee;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+.nav {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+.nav a {
+  text-decoration: none;
+  color: #333;
+  font-size: 15px;
+}
+.book-call-link {
+  font-weight: 500;
+}
